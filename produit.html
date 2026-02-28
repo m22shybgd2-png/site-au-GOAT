@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <title>Nike travis zoom field jack light chocolate</title>
+    <link rel="stylesheet" href="style.css">
+   
+</head>
+<body>
+
+    <header>
+        <a href="index.html" class="back">← Retour à l'accueil</a>
+    </header>
+
+    <section class="product-page">
+
+        <div class="image">
+            <div class="carousel">
+    <button class="prev" onclick="changeImage(-1)">❮</button>
+
+    <img src="image/image2.webp" class="active">
+    <img src="image/image3.webp">
+    <img src="image/image4.webp">
+    <img src="image/image5.webp">
+    <img src="image/image6.webp">
+
+    <button class="next" onclick="changeImage(1)">❯</button>
+</div>
+
+</div>
+
+        <div class="info">
+            <h1>Nike travis zoom field jack light chocolate</h1>
+
+            <p class="price">120€</p>
+
+            <p>
+                Travis zoom field jaxx chocolat blanc 
+
+            Taille 45 👣
+
+            Très bon état : voir photos 👀
+
+            Authentique ✅
+
+            Boîte non fourni 🔥
+
+            Envoie soigné en double box 📦
+
+            Si vous souhaitez composer un lot dites le moi je m’en occupe ! 😁
+            </p>
+
+            <h3>Choisir une taille :</h3>
+            <div class="sizes">
+                <button>45</button>
+              
+            </div>
+
+            <button class="add-cart">Ajouter au panier</button>
+        </div>
+       </section>
+   
+<script>
+   
+let index = 0;
+const images = document.querySelectorAll(".carousel img");
+
+function changeImage(direction) {
+    images[index].classList.remove("active");
+    index = (index + direction + images.length) % images.length;
+    images[index].classList.add("active");
+}
+</script>
+  </body>
+</html>

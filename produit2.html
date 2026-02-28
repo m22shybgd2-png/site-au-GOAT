@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <title>Nike travis zoom field jack light chocolate</title>
+    <link rel="stylesheet" href="style.css">
+   
+</head>
+<body>
+
+    <header>
+        <a href="index.html" class="back">← Retour à l'accueil</a>
+    </header>
+
+    <section class="product-page">
+
+        <div class="image">
+            <div class="carousel">
+    <button class="prev" onclick="changeImage(-1)">❮</button>
+
+    <img src="image/image7.webp" class="active">
+    <img src="image/image8.webp">
+    <img src="image/image9.webp">
+    <img src="image/image10.webp">
+    <img src="image/image11.webp">
+
+    <button class="next" onclick="changeImage(1)">❯</button>
+</div>
+
+</div>
+
+        <div class="info">
+            <h1>Salmon X alp panhui vanilla ice</h1>
+
+            <p class="price">120€</p>
+
+            <p>
+                Salomon alp PANHUI vanilla ice❤️
+
+            Taille 40 2/3 👣
+
+            Neuf avec étiquette 👀
+
+            Authentique, preuve d’authenticité dispo ✅
+
+            Boîte fourni 🔥
+
+            Envoie soigné en double box 📦
+
+            Si vous souhaitez composer un lot dites le moi je m’en occupe ! 😁
+            </p>
+
+            <h3>Choisir une taille :</h3>
+            <div class="sizes">
+                <button>40.5</button>
+              
+            </div>
+
+            <button class="add-cart">Ajouter au panier</button>
+        </div>
+       </section>
+   
+<script>
+   
+let index = 0;
+const images = document.querySelectorAll(".carousel img");
+
+function changeImage(direction) {
+    images[index].classList.remove("active");
+    index = (index + direction + images.length) % images.length;
+    images[index].classList.add("active");
+}
+</script>
+  </body>
+</html>
